@@ -3,3 +3,8 @@
 /node_modules/
 data.json
 data_*.json
+coverage/
+editor/dist/
+.docker/node_modules
+test-results
+AGENTS.md
