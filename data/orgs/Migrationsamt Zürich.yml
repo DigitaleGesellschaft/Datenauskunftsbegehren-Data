@@ -1,0 +1,10 @@
+name: Migrationsamt des Kantons Zürich
+address: |-
+  Migrationsamt des Kantons Zürich
+  Berninastrasse 45
+  Postfach
+  8090 Zürich
+types:
+  - authority
+sources:
+  address: https://www.zh.ch/de/sicherheitsdirektion/migrationsamt.html
