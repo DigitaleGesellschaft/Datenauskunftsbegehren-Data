@@ -1,0 +1,10 @@
+name: Nachrichtendienst des Bundes NDB
+address: |-
+  Nachrichtendienst des Bundes
+  Datenschutzberatung
+  Papiermühlestrasse 20
+  3003 Bern
+types:
+  - intelligence
+sources:
+  address: https://www.vbs.admin.ch/dam/de/sd-web/CrcMOPoTqFgs/Musterbrief-Auskunftsrecht-NDB-de.pdf

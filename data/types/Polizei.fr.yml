@@ -1,0 +1,9 @@
+handle: police
+label: Police cantonale/municipale
+serviceLabel: Police
+paragraphs:
+  - Le renseignement s'étend non seulement aux entrées dans le système informatique,
+    mais également à celles présentes dans le journal et dans la base de données
+    sur les mesures de prévention de la violence etc. Les informations fournies ne
+    doivent pas se limiter à de simples renvois vers des entrées existantes ou
+    d'autres données.

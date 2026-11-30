@@ -141,6 +141,9 @@ export const OrgType = z.enum([
   "payback",
   "mobile",
   "parking",
+  "authority",
+  "police",
+  "intelligence",
 ]);
 
 // see svelte code models/org.js what is optional and what not

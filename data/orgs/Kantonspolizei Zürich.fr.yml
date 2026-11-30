@@ -1,0 +1,11 @@
+name: Police cantonale de Zurich
+address: |-
+  Kantonspolizei Zürich
+  Dienstchef Zentrale Datenverarbeitung
+  Güterstrasse 33
+  Postfach
+  8010 Zürich
+types:
+  - police
+sources:
+  address: https://www.zh.ch/de/sicherheit-justiz/epolice/akteneinsicht-in-polizeirapporte.html
