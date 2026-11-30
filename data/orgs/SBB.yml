@@ -9,11 +9,9 @@ types:
   - online
 privacyStatement:
   paragraphs:
-    - 'Unter Personendaten sind insbesondere auch die folgenden in Ihrer
-      Datenschutzerklärung vom {string:privacyStatementDate} aufgeführten Kategorien,
-      resp. Bearbeitungen von Daten zur Person und zur Kundenaktivität zu verstehen:'
-  variables:
-    privacyStatementDate: Oktober 2020
+    - 'Unter Personendaten sind insbesondere auch die in Ihrer Datenschutzerklärung
+      aufgeführten Kategorien, resp. Bearbeitungen von Daten zur Person und zur
+      Kundenaktivität zu verstehen, beispielsweise:'
   bullets:
     - text: Arten von Daten
       bullets:
