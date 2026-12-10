@@ -1,0 +1,11 @@
+name: Kantonspolizei Bern
+address: |-
+  Kantonspolizei Bern
+  Kommando
+  Waisenhausplatz 32
+  Postfach
+  3001 Bern
+types:
+  - police
+sources:
+  address: https://www.police.be.ch/de/start/ueber-uns/kontaktformular.html
