@@ -1,3 +1,19 @@
+## v3.0.2 – 2026-12-19
+
+- feat: Typen und Adressen für Behörden, Polizei und Nachrichtendienst (#119)
+- chore(deps): bump prettier from 3.10.1 to 3.10.2
+- chore(deps): bump vitest from 5.1.1 to 5.1.2
+- chore: bump to node 26 and allow docker tooling in scripts
+- chore: update .gitignore
+- fix: SBB Datenschutzerklärung ohne Datum referenzieren
+- chore: improve the wording
+- chore(deps): bump vitest from 5.1.0 to 5.1.1
+- chore(deps): bump prettier from 3.9.10 to 3.10.1
+- chore(deps): bump vitest from 5.0.5 to 5.1.0
+- chore(deps): bump prettier from 3.9.9 to 3.9.10 (#113)
+- chore(deps): bump zod from 4.6.5 to 4.6.7 (#117)
+- chore(deps): bump vitest from 5.0.3 to 5.0.5 (#118)
+
 ## v3.0.1 – 2026-10-18
 
 - Hardening (#116)
